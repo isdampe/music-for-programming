@@ -8,9 +8,8 @@
 	"main": "mfp.js",
 	"dependencies": {
 		"blessed": "^0.1.81",
-		"cheerio": "^1.0.0-rc.3",
-		"request": "^2.88.0",
-		"rss-parser": "2.5.2",
+		"request": "^2.88.2",
+		"rss-parser": "^3.10.0",
 		"sha1": "^1.1.1",
 		"fat-mp3": "^0.1.5"
 	},
