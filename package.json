@@ -7,15 +7,18 @@
 	},
 	"main": "mfp.js",
 	"dependencies": {
+		"@flat/lame": "^1.2.8",
+		"axios": "^1.8.1",
 		"blessed": "^0.1.81",
-		"request": "^2.88.2",
+		"fluent-ffmpeg": "^2.1.3",
+		"pcm-volume": "^1.0.0",
 		"rss-parser": "^3.10.0",
 		"sha1": "^1.1.1",
-		"fat-mp3": "^0.1.5"
+		"speaker": "^0.5.5"
 	},
-	"devDependencies": {},
 	"scripts": {
-		"test": "echo \"Error: no test specified\" && exit 1"
+		"test": "echo \"Error: no test specified\" && exit 1",
+		"start": "node mfp.js"
 	},
 	"repository": {
 		"type": "git",
