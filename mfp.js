@@ -1,4 +1,9 @@
 #!/usr/bin/env node
+const fs = require('fs');
+// Redirect stderr to /dev/null to prevent native audio library messages 
+// (e.g., buffer underflows) from overriding the terminal TUI.
+try { fs.closeSync(2); fs.openSync('/dev/null', 'w'); } catch (e) {}
+
 const mfp = require("./lib/mfp.js");
 
 const usage = function() {
